@@ -8,9 +8,28 @@ access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  numberOfBytes: 0
-  numberOfFiles: 0
+  approach:
+  - name: electrophysiological approach
+    schemaKey: ApproachType
+  dataStandard:
+  - identifier: RRID:SCR_015242
+    name: Neurodata Without Borders (NWB)
+    schemaKey: StandardsType
+  measurementTechnique:
+  - name: voltage clamp technique
+    schemaKey: MeasurementTechniqueType
+  numberOfBytes: 131555992
+  numberOfCells: 8
+  numberOfFiles: 8
+  numberOfSubjects: 3
   schemaKey: AssetsSummary
+  species:
+  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
+    name: Mus musculus - House mouse
+    schemaKey: SpeciesType
+  variableMeasured:
+  - VoltageClampStimulusSeries
+  - VoltageClampSeries
 citation: Cui, Qiaoling (2026) Prodromal Alterations in Striatal Circuitry in a Progressive
   Model of Parkinson’s Disease (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002170/draft
 contributor:
